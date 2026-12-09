@@ -1,14 +1,20 @@
 {
-  "generatedAt": "2026-12-08T17:40:45.105Z",
+  "generatedAt": "2026-12-09T19:58:26.939Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/",
   "latest": {
-    "date": "2026-12-08",
-    "title": "AI Builders 简报 - 2026年12月8日",
-    "summary": "OpenAI Nan Yu 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：there's a lot of alpha in muting things that pyo 本期还整理了 12 条 builder 动态、1 期播客。",
+    "date": "2026-12-09",
+    "title": "AI Builders 简报 - 2026年12月9日",
+    "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：Someone said \"big\" on slack, and I agree 本期还整理了 11 条 builder 动态、1 期播客。",
     "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/index.html",
-    "archiveUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-08/index.html"
+    "archiveUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-09/index.html"
   },
   "archive": [
+    {
+      "date": "2026-12-09",
+      "title": "AI Builders 简报 - 2026年12月9日",
+      "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：Someone said \"big\" on slack, and I agree 本期还整理了 11 条 builder 动态、1 期播客。",
+      "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-09/index.html"
+    },
     {
       "date": "2026-12-08",
       "title": "AI Builders 简报 - 2026年12月8日",
@@ -542,12 +548,6 @@
       "title": "AI Builders 简报 - 2026年9月10日",
       "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：One of the greatest joys is debating new model name… 本期还整理了 14 条 builder 动态。",
       "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-09-10/index.html"
-    },
-    {
-      "date": "2026-09-09",
-      "title": "AI Builders 简报 - 2026年9月9日",
-      "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：Demand for Astra is really unprecedented. We're pul… 本期还整理了 15 条 builder 动态。",
-      "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-09-09/index.html"
     }
   ]
 }
