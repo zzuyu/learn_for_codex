@@ -1,14 +1,20 @@
 {
-  "generatedAt": "2026-12-13T20:55:22.102Z",
+  "generatedAt": "2026-12-15T00:34:41.883Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/",
   "latest": {
-    "date": "2026-12-13",
-    "title": "AI Builders 简报 - 2026年12月13日",
-    "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：If you have FOMO and feel that you are on the wrong… 本期还整理了 16 条 builder 动态、1 期播客。",
+    "date": "2026-12-14",
+    "title": "AI Builders 简报 - 2026年12月14日",
+    "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：Will select randomly from DMs over next hour. 随后又补了… 本期还整理了 12 条 builder 动态、1 期播客。",
     "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/index.html",
-    "archiveUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-13/index.html"
+    "archiveUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-14/index.html"
   },
   "archive": [
+    {
+      "date": "2026-12-14",
+      "title": "AI Builders 简报 - 2026年12月14日",
+      "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：Will select randomly from DMs over next hour. 随后又补了… 本期还整理了 12 条 builder 动态、1 期播客。",
+      "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-14/index.html"
+    },
     {
       "date": "2026-12-13",
       "title": "AI Builders 简报 - 2026年12月13日",
@@ -542,12 +548,6 @@
       "title": "AI Builders 简报 - 2026年9月15日",
       "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：This week will also be a level of ships that you co… 本期还整理了 12 条 builder 动态、4 篇官方博客、1 期播客。",
       "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-09-15/index.html"
-    },
-    {
-      "date": "2026-09-14",
-      "title": "AI Builders 简报 - 2026年9月14日",
-      "summary": "OpenAI Head of Product Nan Yu 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：37 signals would have called the the Nuse Feed 本期还整理了 15 条 builder 动态、1 期播客。",
-      "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-09-14/index.html"
     }
   ]
 }
