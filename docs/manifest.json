@@ -1,14 +1,20 @@
 {
-  "generatedAt": "2026-12-17T12:23:35.851Z",
+  "generatedAt": "2026-12-18T11:59:23.226Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/",
   "latest": {
-    "date": "2026-12-17",
-    "title": "AI Builders 简报 - 2026年12月17日",
-    "summary": "OpenAI Thariq 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：the goal of agents shouldn't be to automate creativity, but to… 本期还整理了 15 条 builder 动态、1 期播客。",
+    "date": "2026-12-18",
+    "title": "AI Builders 简报 - 2026年12月18日",
+    "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：So many tokens, such little time 随后又补了一条更具体的上下文：Sen… 本期还整理了 16 条 builder 动态、1 期播客。",
     "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/index.html",
-    "archiveUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-17/index.html"
+    "archiveUrl": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-18/index.html"
   },
   "archive": [
+    {
+      "date": "2026-12-18",
+      "title": "AI Builders 简报 - 2026年12月18日",
+      "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：So many tokens, such little time 随后又补了一条更具体的上下文：Sen… 本期还整理了 16 条 builder 动态、1 期播客。",
+      "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-12-18/index.html"
+    },
     {
       "date": "2026-12-17",
       "title": "AI Builders 简报 - 2026年12月17日",
@@ -542,12 +548,6 @@
       "title": "AI Builders 简报 - 2026年9月19日",
       "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：We were working on the keynote today with @romainhu… 本期还整理了 13 条 builder 动态、1 期播客。",
       "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-09-19/index.html"
-    },
-    {
-      "date": "2026-09-18",
-      "title": "AI Builders 简报 - 2026年9月18日",
-      "summary": "OpenAI Thibault Sottiaux 这组公开动态最值得看的地方，是它把最近在推进的方向讲得更具体了。 先抛出的信号是：Has anyone yet tried to get Astra and Fable to agre… 本期还整理了 15 条 builder 动态。",
-      "url": "https://cdn.jsdelivr.net/gh/zzuyu/learn_for_codex@main/docs/archive/2026-09-18/index.html"
     }
   ]
 }
